@@ -1,0 +1,27 @@
+{
+  "name": "cloudticity-theme",
+  "version": "1.0.0",
+  "description": "A clean and professional Slidev theme with blue/gray colors",
+  "keywords": [
+    "slidev-theme",
+    "slidev"
+  ],
+  "engines": {
+    "slidev": ">=0.48.0"
+  },
+  "author": "Your Name",
+  "license": "MIT",
+  "slidev": {
+    "colorSchema": "both",
+    "defaults": {
+      "fonts": {
+        "sans": "Inter, system-ui, -apple-system, sans-serif",
+        "serif": "Georgia, serif",
+        "mono": "Fira Code, monospace"
+      },
+      "aspectRatio": "16/9",
+      "canvasWidth": 980,
+      "lineNumbers": true
+    }
+  }
+}

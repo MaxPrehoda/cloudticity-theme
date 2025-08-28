@@ -1,0 +1,132 @@
+/* Layout-specific styles */
+
+/* Cover Layout */
+.layout-cover {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  background: linear-gradient(to bottom right, var(--primary-lighter), var(--neutral-white));
+}
+
+html.dark .layout-cover {
+  background: linear-gradient(to bottom right, var(--primary-dark), var(--neutral-darker));
+}
+
+.layout-cover h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: var(--primary-darker);
+}
+
+html.dark .layout-cover h1 {
+  color: var(--primary-accent);
+}
+
+.layout-cover .subtitle {
+  font-size: 1.25rem;
+  text-align: center;
+  color: var(--neutral-dark);
+  margin-bottom: 3rem;
+}
+
+@media (min-width: 768px) {
+  .layout-cover .subtitle {
+    font-size: 1.5rem;
+  }
+}
+
+html.dark .layout-cover .subtitle {
+  color: var(--neutral-light);
+}
+
+/* Section Layout */
+.layout-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  background-color: var(--primary-default);
+}
+
+html.dark .layout-section {
+  background-color: var(--primary-dark);
+}
+
+.layout-section h1 {
+  color: var(--neutral-white);
+  text-align: center;
+  font-size: 3rem;
+}
+
+@media (min-width: 768px) {
+  .layout-section h1 {
+    font-size: 3.75rem;
+  }
+}
+
+/* Two Columns Layout */
+.layout-two-cols {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  height: 100%;
+}
+
+.layout-two-cols .col-left {
+  padding-right: 1rem;
+}
+
+.layout-two-cols .col-right {
+  padding-left: 1rem;
+}
+
+/* Center Layout */
+.layout-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+}
+
+/* Mermaid Layout */
+.layout-mermaid {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.layout-mermaid .mermaid-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--neutral-lighter);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin: 1rem;
+  box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.05);
+}
+
+html.dark .layout-mermaid .mermaid-container {
+  background-color: var(--neutral-darker);
+}
+
+.layout-mermaid.mermaid-left {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.layout-mermaid.mermaid-right {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.layout-mermaid.mermaid-right .mermaid-container {
+  order: 2;
+}
